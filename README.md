@@ -85,6 +85,31 @@ Placed and routed. Before fabrication it would still need a final Batch DRC, a D
 
 The board was opened read-only in PADS Professional through its automation interface. Traces, vias, pads and part outlines were exported, then drawn with matplotlib: one colour per copper layer, pads in gold, vias in grey and part outlines in white. Nothing was changed or saved in the board.
 
+## Applications
+
+- Reference for DDR memory routing on an FPGA board
+- Learning BGA fan-out and length tuning
+- Portfolio example of high-layer-count layout
+
+## FAQ
+
+<details><summary><b>Why 14 layers?</b></summary>
+
+A 780-ball BGA plus two DDR2 SO-DIMMs needs many signal layers and solid reference planes for controlled impedance.
+
+</details>
+
+<details><summary><b>Is it fly-by routing?</b></summary>
+
+DDR2 SO-DIMMs use T-branch style routing; byte lanes are length matched to their strobes.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **DDR2 PCB layout** · **FPGA BGA fan-out** · **14 layer PCB** · **DDR length matching** · **high speed PCB design PADS** · **SO-DIMM routing**.
+
+
 ## More projects
 
 <table>
